@@ -52,7 +52,7 @@ Le script compile le projet et lance la version graphique.
 Compilation :
 
 javac -d build src/packProjet/*.java src/packProjet/Controlleur/*.java src/packProjet/Modele/*.java src/packProjet/Vue/*.java
-```
+
 
 Exécution (interface graphique) :
 
